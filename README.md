@@ -37,6 +37,11 @@ List of state of the art papers, code, and other resources focus on time series 
 
 ## Papers
 
+### 2026
+
+- [The 1.189-Billion Parameter Financial Conformer: Pre-Training Scaling, Base-Rate Calibration, Continual Walk-Forward Geometry & Execution Economics](https://doi.org/10.5281/zenodo.23466965) `Zenodo`
+  - [[code](https://github.com/Ultron09/ohlcv-transformer)]
+
 ### 2025
 
 - [LETS Forecast: Learning Embedology for Time Series Forecasting](https://abrarmajeedi.github.io/deep_edm/) `ICML 2025`
