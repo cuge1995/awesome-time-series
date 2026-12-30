@@ -389,6 +389,8 @@ Analysis and Embedding]() `AAAI 2022`
 
 - [Flow Forecast: A deep learning framework for time series forecasting, classification and anomaly detection built in PyTorch](https://github.com/AIStream-Peelout/flow-forecast)
 
+- [ts-detection: pretrained detection of anomalies, change points, base type and stationarity in a univariate time series](https://github.com/KereMath/ts-detection)
+
 
 ## Datasets
 - [TSDB: A Python Toolbox to Ease Loading Open-Source Time-Series Datasets (supporting 119 datasets)](https://github.com/WenjieDu/TSDB)
